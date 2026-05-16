@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chapter 7 forms</title>
+</head>
+<body>
+    <style>
+        body{ text-align: center;}
+    </style>
+    <fieldset>
+        <legend>User Bio Data</legend>
+        <p>
+         Enter user name:
+        <input type="text" size="50" maximum length="25"/>
+        </p>
+        <p>
+            Enter Your Email:
+            <input type="text" size="45" maximum length="25"/>
+        </p>
+        <p>
+            Enter your pasword:
+            <input type="password" size="45" maximum length="25"/>
+        </p>
+        <p>
+            Enter your gender:
+            <input type="radio" name="gender" value="male"/>male
+              <input type="radio" name="gender" value="female"/>female
+                <input type="radio" name="custom" value="male"/>custom
+        </p>
+        <p>
+          Where You watch us:
+          <input type="checkbox" name="watch" value="instagram"> instagram
+          <input type="checkbox" name="watch" value="facebook"> facebook
+          <input type="checkbox" name="watch" value="whatsapp channel"> whatsapp channel
+          <input type="checkbox" name="watch" value="youtube"> youtube
+          <input type="checkbox" name="watch" value="telegram"> telegram
+        </p>
+        <p> Please give us your feedback
+            <textarea name="comments" maximum cols="50" maxrows="2" >comment here</textarea>
+        </p>
+        <input type="button" name="button" value="submit"/>
+
+    </fieldset>
+</body>
+</html>
